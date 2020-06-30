@@ -21,3 +21,13 @@ Admin sends/receives data on
 Delivery Boy *Receives details of customer and ordered products
 
 Sequence Diagram A sequence diagram shows object interactions arranged in time sequence. It depicts the objects and classes involved in the scenario and the sequence of messages exchanged between the objects needed to carry out the functionality of the scenario. The considered Sequence Diagram has 3 checkpoints the sequence diagram is about student enrolling for a course there are 3 objects Students,Seminar,Course it involves all the interactions between theses objects.
+To merge two or more files 
+Follow the given below steps
+1.Click on file on the top left corner 
+2.click on import, select Fragment
+3.select all files next to the file name text box 
+4.select the file you want to import 
+5.click on open 
+6.the required file is imported 
+
+
